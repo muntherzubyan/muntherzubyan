@@ -1,4 +1,4 @@
-### Hi there, I'm Munther Zubyan 👋
+### Hi there 👋
 
 I'm a **Data Analytics & Artificial Intelligence** graduate from Al-Balqa Applied University (BAU) in Jordan with 3+ years of enterprise operations experience. I specialize in cleaning and analyzing datasets, writing Python scripts, building automated n8n and API data pipelines, and deploying containerized services on Linux servers.
 
