@@ -11,5 +11,5 @@ I'm an **AI & Robotics Engineering** graduate from Al-Balqa Applied University (
 - **[Agent_Schedule_Updater](https://github.com/muntherzubyan/Agent_Schedule_Updater):** Automated employee shift-scheduling workflow built with n8n and Google Sheets.
 
 #### 📫 Connect With Me
-- **LinkedIn:** -[munther zubyan](https://www.linkedin.com/in/munther-zubyan-918871305/)
-- **Email:** (munther.zubyan@gmail.com)
+- **LinkedIn:** [munther zubyan](https://www.linkedin.com/in/munther-zubyan-918871305/)
+- **Email:** [munther.zubyan](munther.zubyan@gmail.com)
