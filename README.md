@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi there, I'm Munther Zubyan 👋
 
-<!--
-**muntherzubyan/muntherzubyan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an **AI & Robotics Engineering** graduate from Al-Balqa Applied University (BAU) in Jordan, focused on building practical workflow automations, backend services, and embedded hardware systems.
 
-Here are some ideas to get you started:
+#### 🛠️ What I Work With
+- **Automation & Backend:** Python (Flask), n8n, Docker, Go, REST APIs, Google Sheets API
+- **AI & Robotics:** Generative AI workflows, Arduino (C++), ESP8266, sensor & motor integration
+- **Web & Tools:** HTML/CSS, JavaScript, Linux (Ubuntu Server), Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 Featured Work
+- **[Agent_Schedule_Updater](https://github.com/muntherzubyan/Agent_Schedule_Updater):** Automated employee shift-scheduling workflow built with n8n and Google Sheets.
+
+#### 📫 Connect With Me
+- **LinkedIn:** [Munther Zubyan][https://www.linkedin.com/in/munther-zubyan-918871305/]
+- **Email:** [munther.zubyan@gmail.com]
